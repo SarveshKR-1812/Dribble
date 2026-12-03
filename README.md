@@ -36,6 +36,9 @@ Step 10:
 Publish the website in the LocalHost.
 
 PROGRAM :
-OUTPUT:
-RESULT:
+OUTPUT:<img width="1320" height="577" alt="Screenshot 2026-12-03 123059" src="https://github.com/user-attachments/assets/46f589a5-d887-4ed9-9348-f59401a3cf13" />
+
+
+
+RESULT: http://127.0.0.1:8000/
 The project for responsive web design in creating a clone of dribble.com is completed successfully.
